@@ -1,48 +1,81 @@
+
 # Hi, I'm Dhanashree Jejurkar! 👋
 
-### 💻 Computer Engineering Graduate | Full Stack Developer Intern
+### 💻 Computer Engineering Graduate (2026) | Full Stack Developer
 
-Welcome to my GitHub profile! I'm passionate about web development and enjoy building practical and user-friendly web applications.
+Welcome to my GitHub profile! I'm passionate about web development and enjoy building practical, user-friendly web applications.
 
 - 🌱 Interested in Full Stack Web Development.
 - 💻 Working with React.js, JavaScript, Node.js and Express.js.
 - 🗄️ Exploring MongoDB and MySQL.
-- 🤝 Worked on Travsolo, a team-based travel planning project.
-- 🚀 Always eager to learn new technologies and build creative solutions.
+- 🚀 Developed web applications through academic projects and internship experience.
+- 🤝 Collaborated on TravSolo, a team-based travel planning project.
+- 📚 Always eager to learn new technologies and improve my development skills.
 
 ### 🛠️ Technical Skills
 
 **Frontend:** HTML5, CSS3, JavaScript, React.js, Bootstrap, Tailwind CSS
 
-**Backend:** Node.js, Express.js
+**Backend:** Node.js, Express.js, REST APIs
 
 **Database:** MongoDB, MySQL
 
-**Programming Languages:** C++, Python
+**Programming Languages:** C, C++, Python, JavaScript
 
-**Tools:** Git, GitHub, VS Code, Canva
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
 
 ### 🚀 Featured Projects
 
-**Travsolo – Travel Planning Platform**
+**1. TravSolo – Solo Travel Website**
 
-A team-based project focused on making travel planning easier.
+A team-based travel planning and blogging platform.
 
-- Explore travel destinations.
+- Explore travel destinations and interesting places.
 - Find hotel stays and travel information.
-- Discover interesting places.
-- Explore travel blogs and resources.
+- Create and share travel blogs.
+- User registration and login functionality.
 
-🔗 [View Travsolo Repository](https://github.com/dhanashreejejurkar-art/Travsolo)
+🔗 [View TravSolo Repository](https://github.com/dhanashreejejurkar-art/Travsolo)
+
+**2. AI-Powered Volunteer Management System for Kumbh Mela**
+
+A final-year project designed to improve volunteer coordination and management during large-scale events.
+
+- Volunteer registration and profile management.
+- AI-based volunteer task allocation based on skills and availability.
+- Attendance and task management.
+- CCTV-based crowd monitoring using computer vision concepts.
+
+🔗 Add repository link after uploading.
+
+**3. Harmony Crochet House – Handmade Shopping Website**
+
+An e-commerce website concept for showcasing and shopping handmade crochet products.
+
+- Browse handmade crochet products.
+- Explore different handmade product categories.
+- View product details and images.
+- User-friendly shopping experience.
+
+🔗 Add repository link after uploading.
+
 
 ### 🎓 Education
 
-Computer Engineering Graduate
+**B.E. – Computer Engineering (2022–2026)**
+
+Guru Gobind Singh College of Engineering and Research Centre, Nashik
+
+Savitribai Phule Pune University
+
+CGPA: 8.60/10
 
 ### 🤝 Connect With Me
 
 - LinkedIn: [Dhanashree Jejurkar](https://www.linkedin.com/in/dhanashree-jejurkar-2a1b24294/)
 - GitHub: [dhanashreejejurkar-art](https://github.com/dhanashreejejurkar-art)
+- Email: jejurkardp@gmail.com
 
 ---
 
