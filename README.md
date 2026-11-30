@@ -47,7 +47,7 @@ A final-year project designed to improve volunteer coordination and management d
 - Attendance and task management.
 - CCTV-based crowd monitoring using computer vision concepts.
 
-🔗 Add repository link after uploading.
+[🔗 Add repository link after uploading.](https://github.com/dhanashreejejurkar-art/AI-Powered-Volunteer-Management-System)
 
 **3. Harmony Crochet House – Handmade Shopping Website**
 
